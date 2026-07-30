@@ -70,3 +70,10 @@ Además de estos métodos, la evolución tecnológica exige la adopción de nuev
 En el entorno operativo práctico, el punto mas débil de la seguridad criptográfica rara vez radica en el algoritmo mismo, sino en la gestión del ciclo de vida de las claves y los errores de configuración de software. La reutilización de claves secretas, el almacenamiento no protegido de credenciales en reposo, el uso de generadores de números pseudoaleatorios defectuosos (PRNG) y la falta de rotación periódica permiten a los atacantes interceptar o deducir el material criptográfico con relativa facilidad. Según la Agencia de Ciberseguridad y Seguridad de Infraestructura de EE. UU.  la mayoría de las brechas de datos asociadas a la criptografía ocurren por implementar conjuntos de cifrado obsoletos (como SSLv3 o MD5) o por exponer claves privadas en repositorios públicos debido a fallos humanos.
 
 
+6. Conclusión
+-------------
+La criptografía se ha convertido en un elemento indispensable para el funcionamiento seguro de la sociedad digital, al garantizar la confidencialidad, la integridad, la autenticación y el no repudio de la información que circula por redes y sistemas. Su alcance no se limita al ámbito técnico, sino que sostiene la confianza en sectores tan diversos como el financiero, la salud, el comercio electrónico y la seguridad nacional. 
+
+No obstante, contar con algoritmos robustos, tanto simétricos como asimétricos, no es suficiente por sí solo, ya que, como se señaló, la mayor parte de las vulnerabilidades reales surgen de una gestión deficiente de las claves y de errores humanos en la configuración de los sistemas. Por ello, el futuro de la criptografía dependerá tanto del desarrollo de nuevas soluciones frente a amenazas emergentes, como la computación cuántica, como de la adopción de buenas prácticas operativas que acompañen esos avances tecnológicos.
+
+En un mundo donde la información es uno de los activos más valiosos, dominar los conceptos de criptografía no es solo una ventaja competitiva, sino una responsabilidad compartida por todos quienes participan en el ecosistema digital.
