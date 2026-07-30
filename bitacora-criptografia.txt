@@ -79,3 +79,22 @@ La criptografía se ha convertido en un elemento indispensable para el funcionam
 No obstante, contar con algoritmos robustos, tanto simétricos como asimétricos, no es suficiente por sí solo, ya que, como se señaló, la mayor parte de las vulnerabilidades reales surgen de una gestión deficiente de las claves y de errores humanos en la configuración de los sistemas. Por ello, el futuro de la criptografía dependerá tanto del desarrollo de nuevas soluciones frente a amenazas emergentes, como la computación cuántica, como de la adopción de buenas prácticas operativas que acompañen esos avances tecnológicos.
 
 En un mundo donde la información es uno de los activos más valiosos, dominar los conceptos de criptografía no es solo una ventaja competitiva, sino una responsabilidad compartida por todos quienes participan en el ecosistema digital.
+
+
+7. Referencias
+--------------
+ ¿Qué es la criptografía? Definición, Importancia, Tipos | Fortinet. (s. f.). Fortinet. https://www.fortinet.com/lat/resources/cyberglossary/what-is-cryptography
+
+ SentinelOne. (2025, 10 noviembre). What is Cryptography? Importance, Types & Risks. SentinelOne. https://www.sentinelone.com/cybersecurity-101/cybersecurity/what-is-  
+ cryptography/
+
+ Cybersecurity encryption systems. (2024, octubre 17). Insights2Techinfo. https://insights2techinfo.com/cybersecurity-encryption-systems/
+
+ Post-Quantum Cryptography Initiative. (s/f). Cybersecurity and Infrastructure Security Agency CISA. Recuperado el 30 de julio de 2026, de   
+ https://www.cisa.gov/topics/risk-management/quantum
+
+ Neha, Singh, J., & Malhotra, D. V. (2024). A research paper on cryptography. International Journal of Advanced Research in Science, Communication and Technology, 
+ 17487, 501–503. https://doi.org/10.48175/ijarsct-17487
+
+
+
