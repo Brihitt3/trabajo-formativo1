@@ -12,3 +12,10 @@ importancia de la criptografía en la sociedad moderna
 La criptografia se ha consolidado como el pilar fundamental de la seguridad digital en la era actual, donde la transición de procesos tradicionales a formatos electrónicos es masiva. Su importancia radica en su capacidad de proteger información sensible contra el acceso no autorizado y la manipulación, tanto en reposo como durante su transmisión
 
 Sin el uso de mecanismos criptográficos,asegurar servicios de comunicación especialmente los inalámbricos, donde el control físico del medio es imposible, sería inmensamente costoso o técnicamente inviable
+
+Puntos claves de la criptografía
+
+-Confidencialidad:Es el objetivo primordial consiste en hacer que el mensaje sea ininteligible para cualquier parte no autorizada esto mediante el cifrado, solo quienes poseen la clave correspondiente pueden recuperar la información original
+-Integridad: Asegura que los datos no sean modificados de manera no autorizada durante su almacenamiento o transmisión
+-Autenticacion: Permite verificar la identidad de las partes involucradas en una comunicación garantizado que el emisor y el receptor sean quienes dicen ser
+-No repudio: Auynque se menciona como parte de la seguridad la red la criptografia asegura que el origen y la recepción de la información sean verificables evitando que una parte niegue haber realizado una transacción
