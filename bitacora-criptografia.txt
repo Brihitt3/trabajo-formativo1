@@ -65,9 +65,11 @@ La implementación de la criptografía se basa en el uso de algoritmos, protocol
 
 5. Amenazas  criptográficas
 ---------------------------
-Además de estos métodos, la evolución tecnológica exige la adopción de nuevas soluciones. La implementación de algoritmos en hardware, como mediante FPGAs, permite obtener mayor velocidad y seguridad física frente a ataques de canal lateral .Asimismo, ante la creciente amenaza de la computación cuántica, la investigación se centra actualmente en el desarrollo de mecanismos resistentes a la cuántica, junto con tecnologías avanzadas como el cifrado homomórfico y las pruebas de conocimiento cero para fortalecer la protección de redes y datos.
+La evolución tecnológica exige implementar algoritmos en hardware como FPGAs para ganar velocidad y frenar ataques físicos de canal lateral. Asimismo, ante la amenaza de la computación cuántica, la investigación actual se enfoca en el desarrollo de mecanismos post-cuánticos, el cifrado homomórfico y las pruebas de conocimiento cero para blindar las redes.
 
-En el entorno operativo práctico, el punto mas débil de la seguridad criptográfica rara vez radica en el algoritmo mismo, sino en la gestión del ciclo de vida de las claves y los errores de configuración de software. La reutilización de claves secretas, el almacenamiento no protegido de credenciales en reposo, el uso de generadores de números pseudoaleatorios defectuosos (PRNG) y la falta de rotación periódica permiten a los atacantes interceptar o deducir el material criptográfico con relativa facilidad. Según la Agencia de Ciberseguridad y Seguridad de Infraestructura de EE. UU.  la mayoría de las brechas de datos asociadas a la criptografía ocurren por implementar conjuntos de cifrado obsoletos (como SSLv3 o MD5) o por exponer claves privadas en repositorios públicos debido a fallos humanos.
+Sin embargo, el peligro real no radica en los algoritmos, sino en la mala gestión de las claves y los errores de configuración de software. Prácticas como reutilizar credenciales, usar generadores aleatorios defectuosos o no rotar el material criptográfico facilitan el trabajo a los atacantes.
+
+Por ello, la agencia CISA señala que la mayoría de las brechas de datos ocurren por fallas humanas. Estos descuidos incluyen la implementación de cifrados obsoletos como SSLv3 o MD5 y la exposición accidental de claves privadas en repositorios públicos.
 
 
 6. Conclusión
