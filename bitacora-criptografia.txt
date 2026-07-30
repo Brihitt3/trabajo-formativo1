@@ -1,0 +1,14 @@
+Criptografiaa : la seguridad de la información en la era digital
+
+En una sociedad cada vez más digital, proteger la información se ha convertido en una necesidad esencial.
+La criptografía es el proceso de ocultar o codificar datos de manera que solo la persona a quien va dirigido un mensaje pueda leerlo e interpretarlo correctamente. Esta disciplina,también conocida como criptologia, no es un invento reciente ,el arte de codificar mensajes se ha practicado durante miles de años, y hoy en día sigue siendo esencial en tecnologías que usamos a diario, como las tarjetas bancarias, las contraseñas de nuestros dispositivos y el comercio electronico.
+
+De manera más precisa la criptografía puede definirse como la práctica de transformar información para garantizar que únicamente su destinatario legitimo pueda acceder a ella y procesarla Como práctica clave dentro de la ciberseguridad combina conocimientos de informatica, ingeniería y matemáticas para diseñar códigos complejos capaces de ocultar el verdadero significado de un mensaje, protegiéndolo de accesos no autorizados
+
+
+importancia de la criptografía en la sociedad moderna
+
+
+La criptografia se ha consolidado como el pilar fundamental de la seguridad digital en la era actual, donde la transición de procesos tradicionales a formatos electrónicos es masiva. Su importancia radica en su capacidad de proteger información sensible contra el acceso no autorizado y la manipulación, tanto en reposo como durante su transmisión
+
+Sin el uso de mecanismos criptográficos,asegurar servicios de comunicación especialmente los inalámbricos, donde el control físico del medio es imposible, sería inmensamente costoso o técnicamente inviable
