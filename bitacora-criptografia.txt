@@ -1,40 +1,49 @@
 Criptografiaa : la seguridad de la información en la era digital
 
+1. Introducción
 En una sociedad cada vez más digital, proteger la información se ha convertido en una necesidad esencial.
 La criptografía es el proceso de ocultar o codificar datos de manera que solo la persona a quien va dirigido un mensaje pueda leerlo e interpretarlo correctamente. Esta disciplina,también conocida como criptologia, no es un invento reciente ,el arte de codificar mensajes se ha practicado durante miles de años, y hoy en día sigue siendo esencial en tecnologías que usamos a diario, como las tarjetas bancarias, las contraseñas de nuestros dispositivos y el comercio electronico.
 
 De manera más precisa la criptografía puede definirse como la práctica de transformar información para garantizar que únicamente su destinatario legitimo pueda acceder a ella y procesarla Como práctica clave dentro de la ciberseguridad combina conocimientos de informatica, ingeniería y matemáticas para diseñar códigos complejos capaces de ocultar el verdadero significado de un mensaje, protegiéndolo de accesos no autorizados
 
+2. Puntos claves de la criptografía
+La criptografía utiliza algoritmos y protocolos matemáticos para convertir texto plano en texto cifrado, logrando objetivos fundamentales de la seguridad de la información
 
-importancia de la criptografía en la sociedad moderna
+2.1 Confidencialidad
+Es el objetivo primordial consiste en hacer que el mensaje sea ininteligible para cualquier parte no autorizada esto mediante el cifrado, solo quienes poseen la clave correspondiente pueden recuperar la información original
 
+2.2 Integridad 
+Asegura que los datos no sean modificados de manera no autorizada durante su almacenamiento o transmisión
+
+2.3 Autenticacion 
+Permite verificar la identidad de las partes involucradas en una comunicación garantizado que el emisor y el receptor sean quienes dicen ser
+
+2.4 No repudio
+Auynque se menciona como parte de la seguridad la red la criptografia asegura que el origen y la recepción de la información sean verificables evitando que una parte niegue haber realizado una transacción
+
+3. Importancia de la criptografía en la sociedad moderna
 
 La criptografia se ha consolidado como el pilar fundamental de la seguridad digital en la era actual, donde la transición de procesos tradicionales a formatos electrónicos es masiva. Su importancia radica en su capacidad de proteger información sensible contra el acceso no autorizado y la manipulación, tanto en reposo como durante su transmisión
 
 Sin el uso de mecanismos criptográficos,asegurar servicios de comunicación especialmente los inalámbricos, donde el control físico del medio es imposible, sería inmensamente costoso o técnicamente inviable
 
+3.1 Sectores donde es relevante
 La relevancia de esta disciplina se extiende a varios sectores críticos de la sociedad:
 -Sector financiero: Facilita transacciones bancarias seguras y protocolos de criptomoeadas
 -atención sanitaria: Protege los registros medicos electronicos, garantizando la privacidad del paciente y las normas
 -Comercio electrónico: Mitiga el fraude y fomenta la confianza del consumidor en las plataformas digitales
 -Seguridad nacional: Previene desequilibrios  que pueden derivar en riesgos graves para la infraestructura y la estabilidad del Estado
 
-Puntos claves de la criptografía
-La criptografía utiliza algoritmos y protocolos matemáticos para convertir texto plano en texto cifrado, logrando objetivos fundamentales de la seguridad de la información
-
--Confidencialidad:Es el objetivo primordial consiste en hacer que el mensaje sea ininteligible para cualquier parte no autorizada esto mediante el cifrado, solo quienes poseen la clave correspondiente pueden recuperar la información original
--Integridad: Asegura que los datos no sean modificados de manera no autorizada durante su almacenamiento o transmisión
--Autenticacion: Permite verificar la identidad de las partes involucradas en una comunicación garantizado que el emisor y el receptor sean quienes dicen ser
--No repudio: Auynque se menciona como parte de la seguridad la red la criptografia asegura que el origen y la recepción de la información sean verificables evitando que una parte niegue haber realizado una transacción
-
-Mecanismos y tecnicas criptográficas
+4. Mecanismos y tecnicas criptográficas
 La implementación de la criptografía se basa en el uso de algoritmos, protocolos y claves que regulan el funcionamiento de los cifradores.Dependiendo de la gestión de las claves se distinguen dos enfoques principales:
 
--Criptografia simetrica
+4.1 Criptografia simetrica
 En este modelo, el emisor y el receptor comparten una unica clave secreta para cifrar y descifrar los mensajes. Es rapida y eficiente, pero presenta el desafio de distribuir la clave de forma segura entre las partes. Algoritmos como AES (Advanced Encryption Standard) son ampliamente utilizados en esta categoría.
 
--Criptografíia asimrtrica
+4.2 Criptografíia asimrtrica
 además conocida como criptografía de clave publica utiliza un par de claves una pública para cifrar y una privada para descifrar. Este sistema resuelve el problema de distribución de claves y es fundamental para protocolos como HTTPS, correos electrónicos seguros y firmas digitales. RSA y ECC (Elliptic Curve Cryptography) son ejemplos representativos
+
+5. Amenazas  criptográficas
 
 Además de estos métodos, la evolución tecnológica exige la adopción de nuevas soluciones. La implementación de algoritmos en hardware, como mediante FPGAs, permite obtener mayor velocidad y seguridad fisica frente a ataques de canal lateral .Asimismo, ante la creciente amenaza de la computación cuántica, la investigación se centra actualmente en el desarrollo de mecanismos resistentes a la cuántica, junto con tecnologías avanzadas como el cifrado homomórfico y las pruebas de conocimiento cero para fortalecer la protección de redes y datos
 
