@@ -1,6 +1,9 @@
 Criptografía : la seguridad de la información en la era digital
 ===============================================================
 
+Estudiante: Villegas Mora Britany
+Fecha: 30 Julio de 2026
+
 1. Introducción
 ---------------
 En una sociedad cada vez más digital, proteger la información se ha convertido en una necesidad esencial.
